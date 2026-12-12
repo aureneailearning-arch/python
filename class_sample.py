@@ -1,6 +1,3 @@
-
-from greet import greet_simple_hello
-
 class sample_building:
     def __init__(self, name, floors):
         self.name = name
@@ -24,9 +21,3 @@ print(type(building1))
 building1.display_info()
 building1.add_floor(5)
 building1.display_info()
-
-
-
-
-name=   "Aurene AI"
-greet_simple_hello(name)
